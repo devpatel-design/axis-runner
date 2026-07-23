@@ -20,12 +20,14 @@ on:
       - 'ios/**'
       - 'assets/**'
       - 'pubspec.yaml'
+      - '.github/workflows/ios-build.yml'
   pull_request:
     paths:
       - 'lib/**'
       - 'ios/**'
       - 'assets/**'
       - 'pubspec.yaml'
+      - '.github/workflows/ios-build.yml'
   workflow_dispatch:
     inputs:
       export_method:
