@@ -1,0 +1,33 @@
+name: axis_runner
+description: "Axis - endless runner"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  webview_flutter: ^4.8.0
+  webview_flutter_wkwebview: ^3.16.0
+  wakelock_plus: ^1.2.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.13.1
+  webview_flutter_platform_interface: ^2.10.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/game/index.html
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  remove_alpha_ios: true
+  image_path: "assets/icon/icon.png"
+  min_sdk_android: 21
